@@ -1,0 +1,154 @@
+.back{
+    text-decoration: none;
+    border: 3px dashed rgb(210, 125, 20);
+    padding: 8px;
+    border-radius: 25px;
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+       
+}
+naav{
+    margin-top: 30px;
+     
+    
+}
+a:hover{
+    background-color: rgb(207, 129, 12);
+
+}
+.ciid{
+    font-weight: bold;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.all{
+    
+    background-color: rgb(249, 249, 249);
+    border-radius: 20px;
+    height: 350px;
+    width: 280px;
+    box-shadow: 1px 1px 9px black;
+    align-items: center;
+    
+    
+
+}
+
+
+
+.sawirka{
+    object-fit: cover;
+     height: 180px;
+    width: 280px;
+     border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+}
+.laptop{
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+.price{
+    text-align: center;
+    font-weight: bold;
+    color: green;
+    font-size: 20px;
+
+}
+.divsel{
+    
+    text-align: center;
+}
+.sell{
+    background-color: brown;
+    border: 3px dashed rgb(225, 90, 41);
+    
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 10px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+
+}
+.wyn{
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+}
+
+.madax1{
+    padding: 20px;
+    padding-right: 587px;
+    margin-top: -8px;
+    background-color: rgb(251, 249, 249);
+    position: fixed;
+   
+}
+
+
+.logo{
+    height: 120px;
+    width: 480px;
+    position: relative;
+    top: -15px;
+    left: -10px;
+}
+
+
+.madax2{
+   position: relative;
+   right: -520px;
+   top: -100px;
+    display: flex;
+    gap: 20px;
+  
+   
+}
+.navigations{
+    font-size: 20px;
+    text-decoration: none;
+    color: blue;
+    
+}
+navigations:hover{
+    color: orangered;
+    border-bottom: 3px solid orangered;
+}
+.backround{
+    width: 1248px;
+    height: 600px;
+}
+.ENGPIC{
+    height: 180px;
+    width: 180px;
+    float: left;
+}
+.ENGTI{
+    font-size: 24PX;
+}
+.QORMO{
+    font-size: 19px;
+}
+
+.footerka{
+    background-color: rgb(13, 13, 129);
+    height: 25%;
+    display: flex;
+    color: white;
+    justify-content: space-around;
+    padding-bottom: 150px;
+    
+}
+.logo2{
+    height: 90px;
+    width: 480px;
+}
+.qormo2{
+    text-align: justify;
+    
+}
+
+
